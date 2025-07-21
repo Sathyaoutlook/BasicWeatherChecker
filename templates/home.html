@@ -1,0 +1,20 @@
+{% extends "base_weather.html" %}
+
+{% block title %}Check Weather{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center p-5 rounded">
+    <h1 class="display-4 mb-4">Check the Weather!</h1>
+    <p class="lead mb-4">Enter a city name to get current weather conditions (using dummy data).</p>
+    
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <form method="POST" action="{{ url_for('home') }}" class="input-group mb-3">
+                <input type="text" class="form-control form-control-lg" name="city_name" placeholder="Enter city name (e.g., London, New York)" aria-label="City Name" required>
+                <button class="btn btn-primary btn-lg" type="submit">Get Weather</button>
+            </form>
+            <small class="text-muted">Try one of these cities: London, New York, Paris, Tokyo, Sydney, Berlin, Cairo, Rio de Janeiro, Delhi, Chennai</small>
+        </div>
+    </div>
+</div>
+{% endblock %}

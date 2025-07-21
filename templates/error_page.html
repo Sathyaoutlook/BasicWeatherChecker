@@ -1,0 +1,15 @@
+{% extends "base_weather.html" %}
+
+{% block title %}Error{% endblock %}
+
+{% block content %}
+<div class="alert alert-danger text-center py-5" role="alert">
+    <h4 class="alert-heading">Oops! Something went wrong.</h4>
+    <p class="lead">{{ error_message }}</p>
+    <hr>
+    <p class="mb-0">Please try checking the weather for another city.</p>
+    <div class="mt-4">
+        <a class="btn btn-danger" href="{{ url_for('home') }}" role="button"><i class="fas fa-redo me-2"></i>Try Again</a>
+    </div>
+</div>
+{% endblock %}
